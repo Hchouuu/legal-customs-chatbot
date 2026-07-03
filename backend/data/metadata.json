@@ -1,0 +1,115 @@
+[
+  {
+    "code": "54/2014/QH13",
+    "title": "Luat Hai quan 2014 (van ban hop nhat 12/VBHN-VPQH)",
+    "effective_from": "2014-06-26",
+    "status": "active"
+  },
+  {
+    "code": "08/2015/NĐ-CP",
+    "title": "Nghi dinh 08/2015/NĐ-CP ve thu tuc ky thuat bien gioi, hai quan",
+    "effective_from": "2015-01-01",
+    "replaced_by": "167/2025/NĐ-CP",
+    "status": "replaced"
+  },
+  {
+    "code": "59/2018/NĐ-CP",
+    "title": "Nghi dinh 59/2018/NĐ-CP sua doi Nghi dinh 08/2015/NĐ-CP",
+    "effective_from": "2018-01-01",
+    "status": "active"
+  },
+  {
+    "code": "167/2025/NĐ-CP",
+    "title": "Nghi dinh 167/2025/NĐ-CP sua doi Nghi dinh 08/2015/NĐ-CP",
+    "effective_from": "2025-01-01",
+    "replaces": "08/2015/NĐ-CP",
+    "status": "active"
+  },
+  {
+    "code": "01/2015/NĐ-CP",
+    "title": "Nghi dinh 01/2015/NĐ-CP ve huong dan thu tuc hai quan",
+    "effective_from": "2015-01-01",
+    "replaced_by": "12/2018/NĐ-CP, 153/2026/NĐ-CP",
+    "status": "replaced"
+  },
+  {
+    "code": "12/2018/NĐ-CP",
+    "title": "Nghi dinh 12/2018/NĐ-CP sua doi Nghi dinh 01/2015/NĐ-CP",
+    "effective_from": "2018-01-01",
+    "replaces": "01/2015/NĐ-CP",
+    "status": "active"
+  },
+  {
+    "code": "153/2026/NĐ-CP",
+    "title": "Nghi dinh 153/2026/NĐ-CP sua doi Nghi dinh 01/2015/NĐ-CP",
+    "effective_from": "2026-01-01",
+    "replaces": "01/2015/NĐ-CP",
+    "status": "active"
+  },
+  {
+    "code": "128/2020/NĐ-CP",
+    "title": "Nghi dinh 128/2020/NĐ-CP, thay the boi 169/2026/NĐ-CP",
+    "effective_from": "2020-01-01",
+    "replaced_by": "169/2026/NĐ-CP",
+    "status": "replaced"
+  },
+  {
+    "code": "169/2026/NĐ-CP",
+    "title": "Nghi dinh 169/2026/NĐ-CP",
+    "effective_from": "2026-01-01",
+    "replaces": "128/2020/NĐ-CP",
+    "status": "active"
+  },
+  {
+    "code": "68/2016/NĐ-CP",
+    "title": "Nghi dinh 68/2016/NĐ-CP",
+    "effective_from": "2016-01-01",
+    "status": "active"
+  },
+  {
+    "code": "38/2015/TT-BTC",
+    "title": "Thong tu 38/2015/TT-BTC, sua doi boi 39/2018/TT-BTC",
+    "effective_from": "2015-01-01",
+    "replaced_by": "39/2018/TT-BTC",
+    "status": "replaced"
+  },
+  {
+    "code": "39/2018/TT-BTC",
+    "title": "Thong tu 39/2018/TT-BTC sua doi Thong tu 38/2015/TT-BTC",
+    "effective_from": "2018-01-01",
+    "replaces": "38/2015/TT-BTC",
+    "status": "active"
+  },
+  {
+    "code": "121/2025/TT-BTC",
+    "title": "Thong tu 121/2025/TT-BTC",
+    "effective_from": "2025-01-01",
+    "status": "active"
+  },
+  {
+    "code": "12/2015/TT-BTC",
+    "title": "Thong tu 12/2015/TT-BTC, sua doi boi 22/2019/TT-BTC",
+    "effective_from": "2015-01-01",
+    "replaced_by": "22/2019/TT-BTC",
+    "status": "replaced"
+  },
+  {
+    "code": "22/2019/TT-BTC",
+    "title": "Thong tu 22/2019/TT-BTC sua doi Thong tu 12/2015/TT-BTC",
+    "effective_from": "2019-01-01",
+    "replaces": "12/2015/TT-BTC",
+    "status": "active"
+  },
+  {
+    "code": "33/2023/TT-BTC",
+    "title": "Thong tu 33/2023/TT-BTC ve quy dinh ve xuat xu hang hoa",
+    "effective_from": "2023-01-01",
+    "status": "active"
+  },
+  {
+    "code": "31/2022/TT-BTC",
+    "title": "Thong tu 31/2022/TT-BTC ve danh muc hang hoa xuat nhap khau",
+    "effective_from": "2022-01-01",
+    "status": "active"
+  }
+]

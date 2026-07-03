@@ -1,0 +1,135 @@
+:root {
+  --bg-1: #081a2c;
+  --bg-2: #0f3a63;
+  --card: rgba(255, 255, 255, 0.08);
+  --text: #ecf2ff;
+  --muted: #b9c7df;
+  --accent: #2ec4b6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+  color: var(--text);
+  background: radial-gradient(circle at top right, #0f4c81 0%, #102640 40%, #081a2c 100%);
+}
+
+.layout {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px;
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 16px;
+}
+
+.side,
+.chat,
+.message,
+.card {
+  background: var(--card);
+  border-radius: 12px;
+  padding: 16px;
+  backdrop-filter: blur(2px);
+}
+
+.messages {
+  height: calc(100vh - 190px);
+  overflow-y: auto;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  padding: 14px;
+  background: rgba(4, 15, 31, 0.45);
+}
+
+#chatForm {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+textarea,
+button {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  font-size: 15px;
+  padding: 10px;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 86px;
+  background: rgba(7, 22, 43, 0.85);
+  color: var(--text);
+}
+
+button {
+  background: linear-gradient(90deg, #2ec4b6, #00a1ff);
+  color: #041022;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.actions button {
+  width: 160px;
+}
+
+h1,
+h3 {
+  margin-top: 0;
+}
+
+.small {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.message {
+  margin-bottom: 10px;
+  white-space: pre-wrap;
+  line-height: 1.5;
+}
+
+.message.user {
+  background: rgba(46, 196, 182, 0.16);
+  border: 1px solid rgba(46, 196, 182, 0.3);
+}
+
+.message.bot {
+  border: 1px solid rgba(0, 161, 255, 0.28);
+  background: rgba(0, 161, 255, 0.09);
+}
+
+.citation {
+  font-size: 13px;
+  color: #d9e6ff;
+}
+
+#docList {
+  margin-top: 12px;
+}
+
+.doc-item {
+  margin-bottom: 10px;
+  border-left: 3px solid var(--accent);
+  padding-left: 10px;
+}
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}

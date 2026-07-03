@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chatbot pháp luật hải quan</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main class="layout">
+    <section class="side">
+      <h1>Chat pháp luật hải quan</h1>
+      <p>Hỏi đáp trên bộ tài liệu pháp luật thủ tục hải quan đã nạp.</p>
+      <button id="refreshDocs">Cập nhật danh mục</button>
+      <div id="docList" class="card"></div>
+      <p class="small">Lưu ý: Nếu chưa có dữ liệu, đặt file <strong>docx/txt</strong> vào <code>backend/data/raw</code> rồi nhấn <strong>Cập nhật danh mục</strong>.</p>
+    </section>
+
+    <section class="chat">
+      <div id="messages" class="messages" role="log" aria-live="polite"></div>
+      <form id="chatForm" autocomplete="off">
+        <textarea id="question" rows="3" placeholder="Nhập câu hỏi..." required></textarea>
+        <div class="actions">
+          <button type="submit">Gửi</button>
+          <button id="clearBtn" type="button">Xóa hội thoại</button>
+        </div>
+      </form>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
